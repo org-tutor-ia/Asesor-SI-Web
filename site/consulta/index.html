@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Consulta guiada | Asesor-SI by EmprendHEC</title>
+<meta name="description" content="Consulta guiada de Asesor-SI by EmprendHEC: conteste cinco pasos, reciba un resumen con orientación inicial y envíelo por correo a asesor-si@emprendhec.com. Este sitio no guarda ni envía sus datos.">
+<link rel="canonical" href="https://asesor-si.tech/consulta/">
+<meta name="theme-color" content="#0a2b63">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Asesor-SI by EmprendHEC">
+<meta property="og:title" content="Consulta guiada | Asesor-SI by EmprendHEC">
+<meta property="og:description" content="Cinco pasos, un resumen con orientación inicial y un correo listo para enviar a Asesor-SI.">
+<meta property="og:url" content="https://asesor-si.tech/consulta/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+ <div class="wrap bar">
+  <a class="brand" href="/" aria-label="Asesor-SI by EmprendHEC, inicio"><span>Asesor<b>-SI</b></span><small>by <em>EmprendHEC</em></small></a>
+  <nav class="nav" aria-label="Principal">
+   <a href="/">Inicio</a>
+   <a href="/#resultados">Resultados</a>
+   <a href="/#su-informacion">Su información</a>
+  </nav>
+ </div>
+</header>
+<main id="contenido">
+<section class="hero hero-sm" aria-labelledby="h-consulta">
+ <div class="wrap">
+  <p class="eyebrow">Asesor-SI by EmprendHEC · Consulta guiada</p>
+  <h1 id="h-consulta">Cuéntenos su reto y reciba una primera orientación</h1>
+  <p class="lead">Conteste cinco pasos breves. Al terminar verá un resumen de su consulta con una orientación inicial y un correo listo para enviar a Asesor-SI.</p>
+  <p class="status"><strong>Esta página no guarda ni envía nada.</strong> Sus respuestas se quedan en su navegador. Solo salen de su equipo si usted decide enviar el correo desde su propio programa de correo.</p>
+ </div>
+</section>
+
+<section aria-labelledby="h-flujo">
+ <div class="wrap">
+  <h2 id="h-flujo" class="sr-only">Formulario de consulta guiada</h2>
+
+  <div class="nojs box" role="note">
+   <p class="eyebrow">Sin JavaScript</p>
+   <p>La consulta guiada necesita JavaScript. Puede consultarnos igual por correo: escriba a <a href="mailto:asesor-si@emprendhec.com?subject=Consulta%20Asesor-SI&amp;body=Tipo%20de%20empresa%20o%20rol%3A%0D%0ASector%3A%0D%0A%C3%81rea%20del%20reto%3A%0D%0ADescripci%C3%B3n%3A%0D%0AObjetivo%3A%0D%0AUrgencia%3A">asesor-si@emprendhec.com</a> con su tipo de empresa o rol, sector, área del reto, descripción, objetivo y urgencia.</p>
+   <p class="note">No envíe contraseñas, números completos de tarjeta, datos de salud ni cifras personales detalladas. Su información se trata conforme a <a href="https://www.emprendhec.com/como-protegemos-su-informacion">Cómo protegemos su información</a> y al <a href="https://www.emprendhec.com/legal/aviso-de-privacidad-asesor-mipyme-si.pdf">Aviso de Privacidad Integral (PDF)</a>.</p>
+  </div>
+
+  <div class="app" id="app" hidden>
+   <p class="progreso"><span id="progreso-texto" aria-live="polite">Paso 1 de 5</span>
+    <progress id="progreso-barra" max="5" value="1" aria-label="Avance de la consulta"></progress></p>
+   <p id="error" class="err" role="alert" hidden></p>
+
+   <form id="form" novalidate autocomplete="off">
+    <fieldset class="step" data-step="1">
+     <legend tabindex="-1">1. ¿Quién consulta?</legend>
+     <label class="opt"><input type="radio" name="rol" value="Emprendedor/a o dueño/a de un negocio" required><span>Soy emprendedor/a o dueño/a de un negocio</span></label>
+     <label class="opt"><input type="radio" name="rol" value="Consultor/a o especialista"><span>Soy consultor/a o especialista</span></label>
+     <label class="opt"><input type="radio" name="rol" value="Institución (universidad, cámara, gobierno o fundación)"><span>Represento a una institución (universidad, cámara, gobierno o fundación)</span></label>
+    </fieldset>
+
+    <fieldset class="step" data-step="2" hidden>
+     <legend tabindex="-1">2. ¿En qué sector está?</legend>
+     <label for="sector">Sector</label>
+     <select id="sector" name="sector" required>
+      <option value="">Elija una opción</option>
+      <option>Alimentos y bebidas</option>
+      <option>Comercio y servicios</option>
+      <option>Manufactura e industria</option>
+      <option>Tecnología</option>
+      <option>Educación</option>
+      <option>Agroindustria</option>
+      <option>Construcción e inmobiliario</option>
+      <option>Gobierno o fundación</option>
+      <option>Otro</option>
+     </select>
+    </fieldset>
+
+    <fieldset class="step" data-step="3" hidden>
+     <legend tabindex="-1">3. ¿En qué área está su reto principal?</legend>
+     <label class="opt"><input type="radio" name="area" value="ventas" required><span>Ventas y clientes</span></label>
+     <label class="opt"><input type="radio" name="area" value="operacion"><span>Operación y productividad</span></label>
+     <label class="opt"><input type="radio" name="area" value="finanzas"><span>Finanzas y costos</span></label>
+     <label class="opt"><input type="radio" name="area" value="personas"><span>Personas y organización</span></label>
+     <label class="opt"><input type="radio" name="area" value="tecnologia"><span>Tecnología e inteligencia artificial</span></label>
+     <label class="opt"><input type="radio" name="area" value="estrategia"><span>Estrategia y crecimiento</span></label>
+     <label class="opt"><input type="radio" name="area" value="legal"><span>Legal y fiscal</span></label>
+    </fieldset>
+
+    <fieldset class="step" data-step="4" hidden>
+     <legend tabindex="-1">4. Cuéntenos su situación</legend>
+     <label for="descripcion">Descripción del reto (mínimo 20 caracteres)</label>
+     <textarea id="descripcion" name="descripcion" rows="6" maxlength="800" required aria-describedby="ayuda-desc"></textarea>
+     <p id="ayuda-desc" class="note">Describa qué pasa, desde cuándo y qué ha intentado. No incluya contraseñas, números de tarjeta, datos de salud ni cifras personales detalladas; use rangos aproximados.</p>
+     <label for="objetivo">¿Qué le gustaría lograr?</label>
+     <input type="text" id="objetivo" name="objetivo" maxlength="200" required>
+    </fieldset>
+
+    <fieldset class="step" data-step="5" hidden>
+     <legend tabindex="-1">5. Urgencia y consentimiento</legend>
+     <label class="opt"><input type="radio" name="urgencia" value="Esta semana" required><span>Esta semana</span></label>
+     <label class="opt"><input type="radio" name="urgencia" value="Este mes"><span>Este mes</span></label>
+     <label class="opt"><input type="radio" name="urgencia" value="Sin prisa, estoy explorando"><span>Sin prisa, estoy explorando</span></label>
+     <label class="opt opt-check"><input type="checkbox" id="consentimiento" name="consentimiento" required><span>He leído <a href="https://www.emprendhec.com/como-protegemos-su-informacion">Cómo protegemos su información</a> y el <a href="https://www.emprendhec.com/legal/aviso-de-privacidad-asesor-mipyme-si.pdf">Aviso de Privacidad Integral (PDF)</a>, y autorizo que Asesor-SI use esta información para atender mi consulta.</span></label>
+     <p class="note">Esta página no almacena ni envía sus respuestas: se procesan solo en su navegador. El consentimiento se incluirá en el correo si usted decide enviarlo.</p>
+    </fieldset>
+
+    <div class="actions" id="acciones-pasos">
+     <button type="button" class="btn btn-secondary" id="btn-atras" hidden>Anterior</button>
+     <button type="button" class="btn btn-primary" id="btn-siguiente">Siguiente</button>
+    </div>
+   </form>
+
+   <div id="resultado" class="result" hidden aria-labelledby="h-resultado" tabindex="-1">
+    <p class="chip">Orientación inicial · generada en su navegador con reglas fijas</p>
+    <h2 id="h-resultado" tabindex="-1">Resumen de su consulta</h2>
+    <dl class="resumen" id="resumen"></dl>
+    <h3>Primera orientación</h3>
+    <p id="orientacion"></p>
+    <h3>Tres primeros pasos sugeridos</h3>
+    <ol id="pasos"></ol>
+    <h3>Información que conviene preparar</h3>
+    <ul id="preparar"></ul>
+    <p class="note" id="aviso-urgencia"></p>
+    <p class="note" id="aviso-area"></p>
+    <p class="note">Este resumen no usa inteligencia artificial: son reglas fijas que ordenan lo que usted escribió. No es un diagnóstico ni sustituye la respuesta de Asesor-SI, que prepara un equipo de agentes de inteligencia artificial especializados de EmprendHEC. Las respuestas pueden contener errores y la decisión final es suya.</p>
+    <div class="actions">
+     <a class="btn btn-primary" id="btn-enviar" href="mailto:asesor-si@emprendhec.com">Enviar a Asesor-SI</a>
+     <button type="button" class="btn btn-secondary" id="btn-copiar">Copiar el resumen</button>
+     <button type="button" class="btn btn-secondary" id="btn-reiniciar">Empezar de nuevo</button>
+    </div>
+    <p id="estado" class="note" role="status" aria-live="polite"></p>
+    <label for="texto-correo">Texto del correo (si su programa de correo no se abre, cópielo y péguelo en un mensaje a asesor-si@emprendhec.com)</label>
+    <textarea id="texto-correo" rows="12" readonly></textarea>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap cols">
+  <div>
+   <p><strong>Asesor-SI by EmprendHEC</strong> · Red Inteligente. Guía. Conecta. Crece.</p>
+   <p>Asesor-SI es un producto de <a href="https://www.emprendhec.com/">EmprendHEC</a>. Este sitio no usa cookies ni analítica.</p>
+   <p>EmprendHEC Educación en Innovación y Desarrollo Tecnológico, S.A.P.I. de C.V. · Valle de Santiago, Guanajuato, México.</p>
+  </div>
+  <ul>
+   <li><a href="/">Inicio</a></li>
+   <li><a href="https://www.emprendhec.com/como-protegemos-su-informacion">Cómo protegemos su información</a></li>
+   <li><a href="https://www.emprendhec.com/legal/aviso-de-privacidad-asesor-mipyme-si.pdf">Aviso de Privacidad Integral (PDF)</a></li>
+   <li><a href="https://www.emprendhec.com/contacto">Contacto de EmprendHEC</a></li>
+  </ul>
+ </div>
+</footer>
+<script src="/assets/consulta.js" defer></script>
+</body>
+</html>
