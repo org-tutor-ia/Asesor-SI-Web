@@ -1,8 +1,10 @@
-Sitio informativo de **Asesor-SI by EmprendHEC** (https://asesor-si.tech). HTML + CSS, sin JavaScript y sin paso de compilación.
+# Asesor-SI-Web
+
+Sitio informativo de **Asesor-SI by EmprendHEC** (https://asesor-si.tech). HTML + CSS, sin paso de compilación. El único JavaScript es `site/assets/consulta.js` (consulta guiada en `/consulta/`): mismo origen, sin red y sin almacenamiento.
 
 ## Estructura
 - `site/`: el sitio completo (se despliega tal cual).
-- `scripts/check.py`: controles automáticos (idioma, enlaces, anclas, accesibilidad, sin precios/emojis/nombre antiguo/tuteo, logo embebido). Ejecute `python3 scripts/check.py`.
+- `scripts/check.py`: controles automáticos (idioma, enlaces, anclas, alt, h1, sin precios/emojis/nombre antiguo/tuteo; scripts solo del mismo origen y sin almacenamiento ni red; sitemap completo). Ejecute `python3 scripts/check.py`.
 - `plan/plan-ejecutivo.md`: plan ejecutivo (plantilla para clientes).
 - `docs/PASOS-AZURE-PAULO.md`: pasos de Azure y DNS.
 
