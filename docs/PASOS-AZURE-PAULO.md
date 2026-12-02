@@ -16,6 +16,7 @@ About 20 minutes of your time. Do them in this order. Paste nothing secret in ch
 **3. Create the Static Web App** (Create a resource → "Static Web App")
 - Plan type: **Free**. Name: `swa-asesor-si`. Same resource group as step 1. Region: any (West US 2 is fine).
 - Deployment source: **GitHub** → authorize → Organization `org-tutor-ia`, Repository `Asesor-SI-Web`, Branch `main`.
+- The first time, the Azure GitHub App may need approval from an **org-tutor-ia admin** (you). If the organization list is empty or GitHub shows a request pending, approve the app under GitHub → Organization `org-tutor-ia` → Settings → GitHub Apps (or the approval email), then try the authorization again.
 - Build preset: **Custom**.
   - App location: `/site`
   - Api location: leave empty
@@ -24,14 +25,21 @@ About 20 minutes of your time. Do them in this order. Paste nothing secret in ch
 - Open the Static Web App's URL (`https://<random-name>.azurestaticapps.net`). The site should already be live there. Send that URL to the CoS.
 
 **4. Add the custom domains** (Static Web App → Custom domains → Add)
+
+If you pointed the registrar to Azure DNS (steps 1–2):
 - Choose **Custom domain on Azure DNS** → pick zone `asesor-si.tech` → domain `asesor-si.tech` (apex) → Add. Azure creates the alias record and validates it.
 - Repeat with `www.asesor-si.tech` (Azure creates the CNAME to the default hostname).
-- If Azure DNS is not offered (zone not yet delegated): choose "Custom domain on other DNS", and add the TXT/CNAME record Azure shows in the zone (Record sets → Add). For the apex use an **A record set with Alias → Azure resource → your Static Web App**; for `www`, a **CNAME** to `<random-name>.azurestaticapps.net`.
+
+If DNS stays at the registrar (you do not change the nameservers to Azure):
+- Do **not** use an Azure Alias A record; that only works inside an Azure DNS zone.
+- Choose **Custom domain on other DNS**. At the registrar, add the **TXT** record Azure shows, to prove you own the domain.
+- For the apex (`asesor-si.tech`), create an **ALIAS**, **ANAME**, or **CNAME-flattening** record pointing to `<random-name>.azurestaticapps.net`. A plain CNAME on the apex is not valid, and a plain A record is not enough because the Static Web App address can change.
+- For `www.asesor-si.tech`, a **CNAME** to `<random-name>.azurestaticapps.net`.
 
 **5. Make the apex the default**
 - In Custom domains, select `asesor-si.tech` → **Set default**. Then `www.asesor-si.tech` redirects to `asesor-si.tech`. The free HTTPS certificate is issued automatically (a few minutes).
 
 **6. Tell the CoS "domain ready"**
-- The CoS then checks: HTTPS on both names, redirect, 404 page, sitemap/robots, OG image, links, mobile render, and reports back.
+- The CoS then checks: HTTPS on both names, redirect, 404 page, sitemap/robots, OG image if one is published, links, mobile render, and reports back.
 
 If any step shows an error, send the exact error text (never keys or tokens) and the CoS will adjust.
