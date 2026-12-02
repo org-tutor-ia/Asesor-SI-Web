@@ -6,12 +6,14 @@ About 20 minutes of your time. Do them in this order. Paste nothing secret in ch
 
 **1. Create the DNS zone** (Azure portal → Create a resource → "DNS zone")
 - Resource group: use your existing one for emprendhec.com, or create `rg-asesor-si`.
-- Name: `asesor-si.tech`
-- Create. Open the zone and copy the **four name servers** (look like `ns1-0X.azure-dns.com`, `ns2-0X.azure-dns.net`, `ns3-0X.azure-dns.org`, `ns4-0X.azure-dns.info`).
+- Name: `asesor-si.tech`.
+- On the **DNS Zone Editor** tab ("Copy your DNS zone here"): leave it empty. That box is only for importing an existing zone file. Click **Review + create**.
+- Open the new zone and copy the **four name servers** (they look like `ns1-0X.azure-dns.com`, `ns2-0X.azure-dns.net`, `ns3-0X.azure-dns.org`, `ns4-0X.azure-dns.info`).
 
-**2. Point the registrar to Azure**
-- At the registrar where you bought asesor-si.tech: turn DNSSEC off if it is on, then replace the nameservers with the four from step 1. Save.
-- Check later with `nslookup -type=NS asesor-si.tech` (minutes to a few hours).
+**2. Point Namecheap to Azure** (Domain List → **Manage**)
+- **Nameservers**: choose **Custom DNS**. Paste the four Azure nameservers, one per line, **without a trailing dot**. Save with the green check.
+- **Advanced DNS** tab: turn **DNSSEC** off if it is on.
+- Propagation takes minutes to a few hours. Check with `nslookup -type=NS asesor-si.tech`.
 
 **3. Create the Static Web App** (Create a resource → "Static Web App")
 - Plan type: **Free**. Name: `swa-asesor-si`. Same resource group as step 1. Region: any (West US 2 is fine).
