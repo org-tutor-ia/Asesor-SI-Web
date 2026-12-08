@@ -36,6 +36,8 @@ for p in pages:
         if a not in ids: errs.append(f"{p.relative_to(root).as_posix()}: ancla rota #{a}")
     if len(re.findall(r"<h1\b", h)) != 1: errs.append(f"{p.relative_to(root).as_posix()}: debe tener un solo h1")
 body = re.sub(r"<script.*?</script>|<style.*?</style>", "", txt_all, flags=re.S)
+# La aportación de un evento (p. ej. el Sprint con CANACINTRA) es un dato del evento, no un precio de Asesor-SI: solo se exime lo marcado con class="event-fee".
+body = re.sub(r'<span class="event-fee">.*?</span>', "", body, flags=re.S)
 body = re.sub(r"<[^>]+>", " ", body)
 for bad, why in [(r"MiPyME-SI|Asesor MiPyME", "nombre antiguo"), (r"\$\s?\d|USD|US\$|\bMXN\b|\bpesos\b", "precio/costo"),
                  (r"[\U0001F300-\U0001FAFF\u2600-\u27BF]", "emoji"), (r"\bTú\b|\btú\b|\bcontáctanos\b", "tuteo")]:
