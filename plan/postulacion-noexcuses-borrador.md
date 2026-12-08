@@ -27,7 +27,7 @@ Small and medium businesses in Spanish-speaking markets rarely have access to tr
 
 **Traction (published figures only)**
 On 6 Nov 2026 Asesor-SI was available as extra support during the **Sprint de IA with the Clúster de Alimentos Guanajuato**, run by EmprendHEC with the Instituto de Innovación de Guanajuato: 11 participants from nine organizations, one 6-hour working day (9:00 to 3:00). Among the **8 people who answered the final evaluation**: 8 of 8 left with a solution or some prototype; 5 of 8 with at least a partial working prototype (3 functional, 2 partial); 62.5 % (5 of 8) reached at least a partial prototype; average recommendation 9.4 out of 10. These figures describe the Sprint, not Asesor-SI alone, and cover the 8 respondents only. Source: https://www.emprendhec.com/insights/sprint-ia-cluster-alimentos-noviembre-2026
-Next: Sprint de IA with Canacintra Zacatecas, 16 Dec 2026 (venue: Blvd. José López Portillo #100, Col. Dependencias Federales, Guadalupe, Zacatecas; time to be confirmed).
+Next: Sprint de IA with Canacintra Zacatecas, 14 Jan 2027, 9:00 to 3:00 (postponed on 7 Dec 2026 from 16 Dec; venue: Blvd. José López Portillo #100, Col. Dependencias Federales, Guadalupe, Zacatecas).
 *Do not add:* user counts, revenue, testimonials or "customers" unless Paulo has verifiable numbers.
 
 **Stage**
