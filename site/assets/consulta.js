@@ -198,8 +198,8 @@
     ].join(NL);
     var asunto = 'Consulta Asesor-SI: ' + area.etiqueta;
     var enlace = document.getElementById('btn-enviar');
-    enlace.href = 'mailto:asesor-si@emprendhec.com?subject=' + encodeURIComponent(asunto) + '&body=' + encodeURIComponent(cuerpoCorreo);
-    document.getElementById('texto-correo').value = 'Para: asesor-si@emprendhec.com' + NL + 'Asunto: ' + asunto + NL + NL + cuerpoCorreo;
+    enlace.href = 'mailto:asesor@asesor-si.tech?subject=' + encodeURIComponent(asunto) + '&body=' + encodeURIComponent(cuerpoCorreo);
+    document.getElementById('texto-correo').value = 'Para: asesor@asesor-si.tech' + NL + 'Asunto: ' + asunto + NL + NL + cuerpoCorreo;
     estado.textContent = '';
   }
 
@@ -231,7 +231,7 @@
   document.getElementById('btn-copiar').addEventListener('click', function () {
     var area = document.getElementById('texto-correo');
     var texto = area.value;
-    function listo() { estado.textContent = 'Resumen copiado. Péguelo en un correo a asesor-si@emprendhec.com.'; }
+    function listo() { estado.textContent = 'Resumen copiado. Péguelo en un correo a asesor@asesor-si.tech.'; }
     function respaldo() {
       area.focus(); area.select();
       try { document.execCommand('copy'); listo(); }
