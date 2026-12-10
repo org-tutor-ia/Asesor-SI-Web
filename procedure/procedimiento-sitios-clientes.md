@@ -86,7 +86,7 @@ Time: started 8:15 a.m. and closed about 8:22 a.m. America/Mexico_City on 2026-1
 Request: Paulo will apply to a .tech startup fund as EmprendHEC, with Asesor-SI as an EmprendHEC product. The fund requires a working product whose primary site is on the .tech domain; an informative page does not qualify. We added a small working flow, a venue for the Zacatecas event, true product-ownership wording, a name-fix PR on the EmprendHEC site, and an internal application draft.
 
 What was done (all direct, no Copilot):
-1. `/consulta/` guided consultation: 5 steps, in-browser summary labeled "orientación inicial" (rule-based), prefilled `mailto:` to asesor-si@emprendhec.com, copy fallback, required consent checkbox with the two privacy links, no storage or sending by the site, accessible (fieldset/legend, labels, focus, aria-live, error alerts), no-JS fallback with the email address.
+1. `/consulta/` guided consultation: 5 steps, in-browser summary labeled "orientación inicial" (rule-based), prefilled `mailto:` to asesor@asesor-si.tech, copy fallback, required consent checkbox with the two privacy links, no storage or sending by the site, accessible (fieldset/legend, labels, focus, aria-live, error alerts), no-JS fallback with the email address.
 2. Home: hero and call-to-action point to `/consulta/`; "Un producto de EmprendHEC"; the site says it is the product's primary home; the privacy bullet no longer says "no forms".
 3. Event block: venue added, date unchanged, "Horario por confirmar" (no time invented).
 4. `scripts/check.py`: scans all pages; allows same-origin scripts only (no inline, no external); bans storage/network APIs in JS; sitemap must list every page.

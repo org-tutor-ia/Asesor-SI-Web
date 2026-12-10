@@ -3,7 +3,7 @@
 **Versión 1.0 · 2 de diciembre de 2026** · Documento de una página; sirve como plantilla para clientes (cambie lo marcado entre corchetes).
 
 ## Qué vamos a lograr
-Un sitio web informativo, claro y rápido que explique **qué es** Asesor-SI by EmprendHEC, **a quién sirve**, **cómo funciona**, **qué lo hace distinto** y **cómo cuidamos su información**, con un solo siguiente paso: escribir a asesor-si@emprendhec.com. [Cliente: objetivo y siguiente paso de su sitio.]
+Un sitio web informativo, claro y rápido que explique **qué es** Asesor-SI by EmprendHEC, **a quién sirve**, **cómo funciona**, **qué lo hace distinto** y **cómo cuidamos su información**, con un solo siguiente paso: escribir a asesor@asesor-si.tech. [Cliente: objetivo y siguiente paso de su sitio.]
 
 ## Qué recibirá
 - Un sitio de una página, adaptado a celular y computadora, con su logotipo y colores.
