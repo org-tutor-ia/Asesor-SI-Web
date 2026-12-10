@@ -42,7 +42,7 @@ body = re.sub(r"<[^>]+>", " ", body)
 for bad, why in [(r"MiPyME-SI|Asesor MiPyME", "nombre antiguo"), (r"\$\s?\d|USD|US\$|\bMXN\b|\bpesos\b", "precio/costo"),
                  (r"[\U0001F300-\U0001FAFF\u2600-\u27BF]", "emoji"), (r"\bTú\b|\btú\b|\bcontáctanos\b", "tuteo")]:
     if re.search(bad, body): errs.append(f"texto visible contiene {why}")
-if "asesor-si@emprendhec.com" not in body: errs.append("falta correo CTA visible")
+if "asesor@asesor-si.tech" not in body: errs.append("falta correo CTA visible")
 css = (root / "assets/styles.css").read_text(encoding="utf-8")
 if "data:image/webp;base64," not in css and "data:image/webp;base64," not in txt_all:
     errs.append("falta el logotipo embebido (data URI webp) en CSS o HTML")
