@@ -118,11 +118,11 @@ footer li{margin:.3rem 0}
 .event .btns{margin:.5rem 0 1rem}
 .event-launch{margin:0 0 .5rem;color:var(--navy)}
 .event-logos-title{margin:.25rem 0 .5rem;font-weight:600;color:var(--navy)}
-.event-logos{list-style:none;margin:0 0 1rem;padding:1rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem 2rem;background:#fff;border:1px solid var(--line);border-radius:var(--r)}
+.event-logos{list-style:none;margin:0 0 1rem;padding:1rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem 1.25rem;background:#fff;border:1px solid var(--line);border-radius:var(--r)}
 .event-logos li{display:flex;align-items:center;justify-content:center;margin:0}
 .event-logos img{display:block;width:auto;object-fit:contain}
 .event-logos .event-logo-sq{height:84px;max-width:84px}
-.event-logos .event-logo-wide{height:56px;max-width:min(240px,100%)}
+.event-logos .event-logo-wide{height:52px;max-width:min(220px,100%)}
 /* 404 */
 .nf{padding:6rem 0;text-align:center}
 @media (max-width:900px){
